@@ -17,6 +17,7 @@ network:
     - copilot
     - github.blog
     - github.com
+    - awesome-copilot.github.com
 tools:
   edit: true
   web-fetch: {}
@@ -38,13 +39,14 @@ safe-outputs:
 # Update GitHub Info
 
 Read `notes/mona-notes.md` and `site/content/github-info.md`. Use the `web-fetch`
-tool to read both:
+tool to read all of these sources:
 
 - https://github.blog/latest/
 - https://github.blog/changelog/
+- https://awesome-copilot.github.com/workflows/
 
 Select only recent developments that are concrete, relevant to the page's
-developer audience, and supported by the fetched official sources. Keep any
+developer audience, and supported by the fetched sources. Keep any
 update short and practical, preserve the page's existing structure and themes,
 and cite each addition with a direct source link. Do not add unsupported claims
 or rewrite unrelated content.
